@@ -241,8 +241,13 @@
 	}
 
 	.theme-toggle:hover {
-		color: var(--color-secondary-dark);
+		color: var(--color-secondary);
 	}
+
+	.theme-toggle:active {
+		color: var(--color-secondary);
+	}
+
 
 	.theme-toggle svg {
 		width: 18px;
