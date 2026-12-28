@@ -3,11 +3,18 @@
 
 	const projects = [
 		{
+			title: 'Goalkeeper',
+			href: 'https://github.com/acholthitchanta/goalkeeper',
+			description:
+				'A productivity tracker & goal planner. Breaks down big goals into monthly milestones, weekly goals, and daily tasks with optional AI-generated plans and tracks progress over time. Built with Next.js, TypeScript, Supabase, and OpenAI API.',
+			meta: 'December 2026'
+		},
+		{
 			title: 'Solis and Luna Arts',
 			href: 'https://solisandlunaarts.com',
 			description:
-				'Rebuilt the website for a 501(c)(3) that uses therapeutic arts to bring joy and companionship to patients. Migrated from EJS + Firebase to React, Vite, Node.js, and Supabase. Features include an admin dashboard for staff and an interactive chapter map.',
-			meta: 'June 2026 - Present'
+				'Rebuilt the website for a 501(c)(3) nonprofit that uses therapeutic arts to bring joy and companionship to patients. Migrated from EJS + Firebase to React, Vite, Node.js, and Supabase. Features include an admin dashboard for staff and an interactive chapter map.',
+			meta: 'June-July 2026'
 		},
 		{
 			title: 'Ride Within Reach',
@@ -20,16 +27,17 @@
 			title: 'ProViolin',
 			href: 'https://github.com/acholthitchanta/ProViolin',
 			description:
-				'A computer vision application that corrects violin form. 3rd place at the University of Arkansas ACM Hackathon.',
+				'A computer vision application that corrects violin form. Built with Flask and YOLO8. 3rd place at the University of Arkansas ACM Hackathon.',
 			meta: 'April 2026'
 		},
 		{
 			title: 'Localized',
 			href: 'https://github.com/acholthitchanta/localized',
 			description:
-				'A platform for discovering and supporting local businesses through listings, reviews, and coupons, with authentication and search and filtering. 3rd place at FBLA State Coding & Programming.',
+				'A platform for discovering and supporting local businesses through listings, reviews, and coupons, with authentication and search and filtering. React + Firebase stack. 3rd place at FBLA State Coding & Programming.',
 			meta: 'March 2026'
 		}
+		
 	];
 </script>
 
