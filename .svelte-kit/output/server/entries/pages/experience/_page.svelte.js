@@ -13,7 +13,7 @@ function _page($$renderer) {
 		entries: [
 			{
 				title: "Incoming Software Engineer Intern",
-				org: "J.B. Hunt · Lowell, AR",
+				org: "J.B. Hunt Transport Services · Lowell, AR",
 				dates: "Summer 2027"
 			},
 			{

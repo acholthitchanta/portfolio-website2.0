@@ -8,10 +8,37 @@
 	import { page } from '$app/state';
 	import { onMount } from 'svelte';
 
+	// Source - https://stackoverflow.com/a/30303898
+// Posted by blade, modified by community. See post 'Timeline' for change history
+// Retrieved 2026-12-28, License - CC BY-SA 4.0
+
+	function hasTouch() {
+		return 'ontouchstart' in document.documentElement || navigator.maxTouchPoints > 0;
+	}
+
+	// remove all the :hover rules on touch devices (browser-only, so it runs in onMount)
+	function removeHoverRules() {
+		for (const styleSheet of Array.from(document.styleSheets)) {
+			let rules: CSSRuleList;
+			try {
+				rules = styleSheet.cssRules; // throws for cross-origin stylesheets
+			} catch {
+				continue;
+			}
+			for (let ri = rules.length - 1; ri >= 0; ri--) {
+				const rule = rules[ri];
+				if (rule instanceof CSSStyleRule && rule.selectorText.includes(':hover')) {
+					styleSheet.deleteRule(ri);
+				}
+			}
+		}
+	}
+
 	let theme = $state<'light' | 'dark'>('light');
 
 	onMount(() => {
 		theme = document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
+		if (hasTouch()) removeHoverRules();
 	});
 
 	function toggleTheme() {
@@ -155,7 +182,13 @@
 	}
 
 	.page:hover {
-		color: var(--color-secondary-dark);
+		color: var(--color-secondary);
+		opacity: 1;
+	}
+
+	
+	.page:active {
+		color: var(--color-secondary);
 		opacity: 1;
 	}
 
@@ -180,7 +213,12 @@
 	}
 
 	.social:hover {
-		color: var(--color-secondary-dark);
+		color: var(--color-secondary);
+		opacity: 1;
+	}
+
+	.social:active {
+		color: var(--color-secondary);
 		opacity: 1;
 	}
 
@@ -306,7 +344,7 @@
 
 		.page {
 			padding-block: 0.75rem;
-			font-size: 1.5rem;
+			font-size: 1rem;
 		}
 
 		.scrim {

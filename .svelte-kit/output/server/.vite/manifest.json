@@ -115,7 +115,7 @@
     ]
   },
   "src/lib/assets/instagram.svg": {
-    "file": "_app/immutable/assets/instagram.DwmZPwi9.svg",
+    "file": "_app/immutable/assets/instagram.BLLNNX-e.svg",
     "src": "src/lib/assets/instagram.svg"
   },
   "src/lib/assets/posters/Sade.jpg": {
@@ -241,10 +241,10 @@
       "_index-server.js"
     ],
     "css": [
-      "_app/immutable/assets/_layout.CtVx_3tC.css"
+      "_app/immutable/assets/_layout.BBn45tvi.css"
     ],
     "assets": [
-      "_app/immutable/assets/instagram.DwmZPwi9.svg"
+      "_app/immutable/assets/instagram.BLLNNX-e.svg"
     ]
   },
   "src/routes/+page.svelte": {
@@ -257,7 +257,7 @@
       "_PosterImage.js"
     ],
     "css": [
-      "_app/immutable/assets/_page.DkFRJ2W4.css"
+      "_app/immutable/assets/_page.C_Zxk8gn.css"
     ]
   },
   "src/routes/experience/+page.svelte": {
@@ -295,7 +295,7 @@
       "_index-server.js"
     ],
     "css": [
-      "_app/immutable/assets/_page.CTVFEuN4.css"
+      "_app/immutable/assets/_page.MXn1o_4W.css"
     ]
   }
 }

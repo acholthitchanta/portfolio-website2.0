@@ -9,7 +9,7 @@ return {
 	app_path: "_app",
 	assets: new Set(["fonts/Lato-Black.woff","fonts/Poppins-Regular.woff","robots.txt"]),
 	mime_types: {".woff":"font/woff",".txt":"text/plain"},
-	client: {start:"_app/immutable/entry/start.D0MJqeGY.js",app:"_app/immutable/entry/app.lsxeLyRR.js",imports:["_app/immutable/entry/start.D0MJqeGY.js","_app/immutable/entry/payload.DSmR2FwN.js","_app/immutable/chunks/Tajvzt7p.js","_app/immutable/chunks/CMdiIsDY.js","_app/immutable/chunks/Degkgw7g.js","_app/immutable/chunks/DrTmJYAl.js","_app/immutable/entry/app.lsxeLyRR.js"],stylesheets:[],fonts:[],uses_env_dynamic_public:false},
+	client: {start:"_app/immutable/entry/start.D0MJqeGY.js",app:"_app/immutable/entry/app.DkjmrS2K.js",imports:["_app/immutable/entry/start.D0MJqeGY.js","_app/immutable/entry/payload.DSmR2FwN.js","_app/immutable/chunks/Tajvzt7p.js","_app/immutable/chunks/CMdiIsDY.js","_app/immutable/chunks/Degkgw7g.js","_app/immutable/chunks/DrTmJYAl.js","_app/immutable/entry/app.DkjmrS2K.js"],stylesheets:[],fonts:[],uses_env_dynamic_public:false},
 	
 	nodes: [
 		__memo(() => import('./nodes/0.js')),

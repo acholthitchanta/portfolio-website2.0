@@ -47,13 +47,13 @@ function _page($$renderer) {
 		{
 			title: "Solis and Luna Arts",
 			href: "https://solisandlunaarts.com",
-			description: "Rebuilt the website for a 501(c)(3) that uses therapeutic arts to bring joy and companionship to patients. Migrated from EJS + Firebase to React, Vite, Node.js, and Supabase, with an admin dashboard for staff to write blog posts and an interactive chapter map.",
+			description: "Rebuilt the website for a 501(c)(3) that uses therapeutic arts to bring joy and companionship to patients. Migrated from EJS + Firebase to React, Vite, Node.js, and Supabase. Features include an admin dashboard for staff and an interactive chapter map.",
 			meta: "June 2026 - Present"
 		},
 		{
 			title: "Ride Within Reach",
 			href: "https://ridewithinreach.org",
-			description: "Built the website for a nonprofit expanding mountain bike access for youth in Northwest Arkansas, including program pages, an auto-scrolling sponsor carousel, and ways to donate, partner, and volunteer.",
+			description: "Commissioned to build the website for a nonprofit expanding mountain bike access for youth in Northwest Arkansas.",
 			meta: "August 2026"
 		},
 		{

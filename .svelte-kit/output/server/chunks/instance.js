@@ -25,7 +25,7 @@ var options = {
 	csrf_trusted_origins: [],
 	service_worker_options: void 0,
 	templates: {
-		app: ({ head, body, assets, nonce, env }) => "<!doctype html>\n<html lang=\"en\">\n	<head>\n		<meta charset=\"utf-8\" />\n		<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n		<meta name=\"text-scale\" content=\"scale\" />\n\n		<meta\n			name=\"description\"\n			content=\"my portfolio website ig\"\n		/>\n		<meta name=\"author\" content=\"Faye Cholthitchanta\" />\n		<meta name=\"color-scheme\" content=\"light dark\" />\n		<meta name=\"theme-color\" content=\"#ffffff\" media=\"(prefers-color-scheme: light)\" />\n		<meta name=\"theme-color\" content=\"#121212\" media=\"(prefers-color-scheme: dark)\" />\n		<meta name=\"format-detection\" content=\"telephone=no\" />\n\n		<meta property=\"og:type\" content=\"website\" />\n		<meta property=\"og:site_name\" content=\"Faye Cholthitchanta\" />\n		<meta property=\"og:title\" content=\"Faye Cholthitchanta\" />\n		<meta\n			property=\"og:description\"\n			content=\"my portfolio website ig\"\n		/>\n		<meta property=\"og:locale\" content=\"en_US\" />\n		<meta name=\"twitter:card\" content=\"summary\" />\n		<script>\n			try {\n				const saved = localStorage.getItem('theme');\n				const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;\n				document.documentElement.dataset.theme = dark ? 'dark' : 'light';\n			} catch {}\n		<\/script>\n		" + head + "\n	</head>\n	<body data-sveltekit-preload-data=\"hover\">\n		<div style=\"display: contents\">" + body + "</div>\n	</body>\n</html>\n",
+		app: ({ head, body, assets, nonce, env }) => "<!doctype html>\r\n<html lang=\"en\">\r\n	<head>\r\n		<meta charset=\"utf-8\" />\r\n		<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\r\n		<meta name=\"text-scale\" content=\"scale\" />\r\n\r\n		<meta\r\n			name=\"description\"\r\n			content=\"my portfolio website ig\"\r\n		/>\r\n		<meta name=\"author\" content=\"Faye Cholthitchanta\" />\r\n		<meta name=\"color-scheme\" content=\"light dark\" />\r\n		<meta name=\"theme-color\" content=\"#ffffff\" media=\"(prefers-color-scheme: light)\" />\r\n		<meta name=\"theme-color\" content=\"#121212\" media=\"(prefers-color-scheme: dark)\" />\r\n		<meta name=\"format-detection\" content=\"telephone=no\" />\r\n\r\n		<meta property=\"og:type\" content=\"website\" />\r\n		<meta property=\"og:site_name\" content=\"Faye Cholthitchanta\" />\r\n		<meta property=\"og:title\" content=\"Faye Cholthitchanta\" />\r\n		<meta\r\n			property=\"og:description\"\r\n			content=\"my portfolio website ig\"\r\n		/>\r\n		<meta property=\"og:locale\" content=\"en_US\" />\r\n		<meta name=\"twitter:card\" content=\"summary\" />\r\n		<script>\r\n			try {\r\n				const saved = localStorage.getItem('theme');\r\n				const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;\r\n				document.documentElement.dataset.theme = dark ? 'dark' : 'light';\r\n			} catch {}\r\n		<\/script>\r\n		" + head + "\r\n	</head>\r\n	<body data-sveltekit-preload-data=\"hover\">\r\n		<div style=\"display: contents\">" + body + "</div>\r\n	</body>\r\n</html>\r\n",
 		error: error_template_default
 	}
 };
@@ -268,7 +268,7 @@ function server_data_serializer(event, state) {
 	let promise_id = 1;
 	let max_nodes = -1;
 	const iterator = create_async_iterator();
-	const global = "__sveltekit_11k2mbg";
+	const global = "__sveltekit_ea79we";
 	/** @type {(js: JavaScriptTag, id: number) => any} */
 	const defer = is_devalue_5 ? (_, id) => `${global}.defer(${id})` : (js, id) => js`globalThis[${global}].defer(${id})`;
 	/** @param {number} index */
@@ -1569,7 +1569,7 @@ async function render_response({ branch, fetched, page_config, status, error = n
 			"crossorigin"
 		]);
 	}
-	const global = "__sveltekit_11k2mbg";
+	const global = "__sveltekit_ea79we";
 	const { data, chunks } = data_serializer.get_data(csp);
 	if (page_config.ssr && page_config.csr) body += `\n\t\t\t${fetched.map((item) => serialize_data(item, resolve_opts.filterSerializedResponseHeaders, is_prerendering(state))).join("\n			")}`;
 	if (page_config.csr && client) {
@@ -1593,7 +1593,7 @@ async function render_response({ branch, fetched, page_config, status, error = n
 			}
 		}
 		const blocks = [];
-		const properties = [`base: ${base_expression}`, `version: ${s("1798425293731")}`];
+		const properties = [`base: ${base_expression}`, `version: ${s("1798479037031")}`];
 		if (assets) properties.push(`assets: ${s(assets)}`);
 		if (client.uses_env_dynamic_public) properties.push(`env: ${load_env_eagerly ? "null" : devalue.uneval(rendered_env)}`);
 		if (chunks) {

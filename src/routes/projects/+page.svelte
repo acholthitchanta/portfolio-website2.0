@@ -114,14 +114,16 @@
 		min-height: 150px;
 		padding: 1.25rem;
 		margin-inline: -1.25rem;
-		border-radius: 0.75rem;
 		color: inherit;
 		text-decoration: none;
 		transition: background-color 0.2s ease;
 	}
 
-	.project:hover,
-	.project:focus-visible {
+	.project:hover{
+		background-color: var(--color-hover);
+	}
+
+	.project:active {
 		background-color: var(--color-hover);
 	}
 
