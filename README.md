@@ -1,3 +1,3 @@
 # new website
 
-sveltekit & typscript
+sveltekit & typescript
