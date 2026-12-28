@@ -1,0 +1,60 @@
+@font-face {
+	font-family: 'Poppins';
+	src: url('/fonts/Poppins-Regular.woff') format('woff');
+	font-weight: 400;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Lato';
+	src: url('/fonts/Lato-Black.woff') format('woff');
+	font-weight: 900;
+	font-display: swap;
+}
+
+:root {
+	--color-bg: #ffffff;
+	--color-text: #111111;
+	--color-secondary: #2563eb;
+	--color-secondary-dark: color-mix(in srgb, var(--color-secondary) 70%, black);
+	--color-muted: #6b6b6b; /* secondary text */
+	--color-hover: #f2f2f2; /* card hover background */
+	--color-empty: #ebebeb; /* empty contribution squares */
+	color-scheme: light;
+	--font-sans: 'Poppins', system-ui, sans-serif;
+	--font-heading: 'Lato', system-ui, sans-serif;
+	--page-gutter: clamp(1.25rem, 8vw, 8rem);
+}
+
+/* Set by the theme toggle in the nav (and by the script in app.html before first paint). */
+:root[data-theme='dark'] {
+	--color-bg: #121212;
+	--color-text: #ededed;
+	--color-secondary: #4f8cff;
+	--color-muted: #a3a3a3;
+	--color-hover: #243048;
+	--color-empty: #262626;
+	color-scheme: dark;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	padding-inline: var(--page-gutter);
+	background: var(--color-bg);
+	color: var(--color-text);
+	font-family: var(--font-sans);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-family: var(--font-heading);
+	font-weight: 900;
+}

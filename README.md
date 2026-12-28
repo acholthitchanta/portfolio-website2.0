@@ -1,0 +1,3 @@
+# new website
+
+sveltekit & typscript
