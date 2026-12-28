@@ -37,6 +37,11 @@
 	});
 
 	$effect(() => {
+		void itemWidth;
+		animate = false;
+	});
+
+	$effect(() => {
 		if (!canScroll) return;
 		const id = setInterval(() => {
 			if (startIndex >= posters.length + visibleCount) {
@@ -96,23 +101,15 @@
 
 	.track {
 		display: flex;
+		align-items: flex-start;
 		gap: var(--gap);
 		transition: transform 0.5s ease;
 	}
 
 	.item {
-		flex: 0 0 var(--item-width);
-		aspect-ratio: 1280 / 1978;
+		flex: none;
+		width: var(--item-width);
+		height: calc(var(--item-width) * 1978 / 1280);
 		overflow: hidden;
-	}
-
-	@media (max-width: 700px) {
-		.item {
-			aspect-ratio: 1 / 1;
-		}
-
-		.item {
-			--poster-position: top;
-		}
 	}
 </style>
