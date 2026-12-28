@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { posters } from '#lib/posters.ts';
+	import PosterImage from '#lib/PosterImage.svelte';
 
 	const MIN_ITEM_WIDTH = 200; // posters stretch above this to fill the full width
 	const EXTRA_POSTERS = 1; // squeeze in this many more posters than would fit at MIN_ITEM_WIDTH
@@ -88,7 +89,7 @@
 		>
 			{#each extended as poster, i (`${poster.src}-${i}`)}
 				<div class="item">
-					<img src={poster.src} alt={poster.alt} loading="lazy" />
+					<PosterImage src={poster.src} alt={poster.alt} />
 				</div>
 			{/each}
 		</div>
@@ -113,13 +114,6 @@
 		overflow: hidden;
 	}
 
-	.item img {
-		width: 100%;
-		height: 100%;
-		object-fit: cover;
-		display: block;
-	}
-
 	/* On phones, use a shorter shape so the carousel doesn't take up as much height.
 	   This trims a little off the top and bottom of each poster. */
 	@media (max-width: 700px) {
@@ -128,8 +122,8 @@
 		}
 
 		/* most posters have their title at the top, so trim from the bottom instead */
-		.item img {
-			object-position: top;
+		.item {
+			--poster-position: top;
 		}
 	}
 </style>

@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { posters } from '#lib/posters.ts';
+	import PosterImage from '#lib/PosterImage.svelte';
 </script>
 
 <svelte:head>
@@ -7,7 +8,7 @@
 </svelte:head>
 <div class="grid">
 	{#each posters as poster (poster.src)}
-		<img src={poster.src} alt={poster.alt} loading="lazy" />
+		<div class="item"><PosterImage src={poster.src} alt={poster.alt} /></div>
 	{/each}
 </div>
 
@@ -19,15 +20,12 @@
 		margin-bottom: 3rem;
 	}
 
-	img {
-		width: 100%;
+	.item {
 		aspect-ratio: 1280 / 1978;
-		object-fit: cover;
-		display: block;
 		transition: transform 0.1s ease;
 	}
 
-	img:hover {
+	.item:hover {
 		transform: scale(1.05);
 		position: relative;
 		z-index: 1; /* sit above neighbors while enlarged */
@@ -42,7 +40,7 @@
 	}
 
 	@media (prefers-reduced-motion: reduce) {
-		img {
+		.item {
 			transition: none;
 		}
 	}
