@@ -43,9 +43,11 @@
 			<li>
 				<a href={project.href} target="_blank" rel="noopener noreferrer" class="project">
 					<div class="text">
-						<h2>{project.title}</h2>
+						<div class="heading">
+							<h2>{project.title}</h2>
+							<span class="meta">{project.meta}</span>
+						</div>
 						<p class="description">{project.description}</p>
-						<p class="meta">{project.meta}</p>
 					</div>
 					<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true">
 						<path d="M7 17 17 7M8 7h9v9" />
@@ -129,6 +131,14 @@
 		max-width: 36rem;
 	}
 
+	.heading {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		column-gap: 0.75rem;
+		row-gap: 0.25rem;
+	}
+
 	h2 {
 		margin: 0;
 		font-size: clamp(1.25rem, 2.5vw, 1.5rem);
@@ -142,7 +152,6 @@
 	}
 
 	.meta {
-		margin: 0.5rem 0 0;
 		font-size: 0.875rem;
 		color: var(--color-muted);
 	}
