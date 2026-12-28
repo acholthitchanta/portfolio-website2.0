@@ -4,8 +4,27 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="text-scale" content="scale" />
+
+		<meta
+			name="description"
+			content="my portfolio website ig"
+		/>
+		<meta name="author" content="Faye Cholthitchanta" />
+		<meta name="color-scheme" content="light dark" />
+		<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+		<meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)" />
+		<meta name="format-detection" content="telephone=no" />
+
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="Faye Cholthitchanta" />
+		<meta property="og:title" content="Faye Cholthitchanta" />
+		<meta
+			property="og:description"
+			content="my portfolio website ig"
+		/>
+		<meta property="og:locale" content="en_US" />
+		<meta name="twitter:card" content="summary" />
 		<script>
-			// Apply the saved (or system) theme before the page paints, so there's no flash.
 			try {
 				const saved = localStorage.getItem('theme');
 				const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;

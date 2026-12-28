@@ -1,4 +1,3 @@
-// Every image in the posters folder, loaded at build time.
 const modules = import.meta.glob('./assets/posters/*.{jpg,jpeg,png,webp}', {
 	eager: true,
 	import: 'default'

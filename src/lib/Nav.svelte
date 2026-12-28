@@ -20,7 +20,6 @@
 		try {
 			localStorage.setItem('theme', theme);
 		} catch {
-			// storage blocked (e.g. private mode); the choice just won't be remembered
 		}
 	}
 
@@ -36,15 +35,12 @@
 		{ href: 'https://www.youtube.com/@acholthitchanta', label: 'YouTube', icon: youtube }
 	];
 
-	// Mobile menu: the page links fold into a button and slide in from the right when opened.
 	let menuOpen = $state(false);
 
-	// Stop the page behind the menu from scrolling while it's open.
 	$effect(() => {
 		document.body.style.overflow = menuOpen ? 'hidden' : '';
 	});
 
-	// Close the menu whenever the page changes.
 	$effect(() => {
 		page.url.pathname;
 		menuOpen = false;
@@ -86,7 +82,6 @@
 				target={href.startsWith('mailto:') ? undefined : '_blank'}
 				rel={href.startsWith('mailto:') ? undefined : 'noopener noreferrer'}
 			>
-				<!-- drawn as a mask so the icon takes the link's color (and can change it on hover) -->
 				<span class="icon" style:--icon="url(&quot;{icon}&quot;)"></span>
 			</a>
 		{/each}
@@ -97,7 +92,6 @@
 			aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
 		>
 			{#if theme === 'dark'}
-				<!-- sun -->
 				<svg viewBox="0 0 24 24" aria-hidden="true">
 					<circle cx="12" cy="12" r="4" />
 					<path
@@ -105,7 +99,6 @@
 					/>
 				</svg>
 			{:else}
-				<!-- moon -->
 				<svg viewBox="0 0 24 24" aria-hidden="true">
 					<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
 				</svg>
@@ -126,7 +119,6 @@
 	</button>
 
 	{#if menuOpen}
-		<!-- tapping outside the menu closes it; sits above the social icons so they dim too -->
 		<button class="scrim" aria-label="Close menu" tabindex="-1" onclick={() => (menuOpen = false)}
 		></button>
 	{/if}
@@ -135,7 +127,7 @@
 <style>
 	nav {
 		position: relative;
-		z-index: 1000; /* nav and its mobile menu sit above all page content */
+		z-index: 1000;
 		display: flex;
 		flex-wrap: wrap;
 		justify-content: space-between;
@@ -244,7 +236,6 @@
 			height: 15px;
 		}
 
-		/* Hamburger that turns into an X when open. */
 		.menu-button {
 			display: flex;
 			flex-direction: column;
@@ -279,7 +270,6 @@
 			transform: translateY(-7px) rotate(-45deg);
 		}
 
-		/* The page links become a panel that slides in from the right edge. */
 		.pages {
 			position: fixed;
 			top: 0;
@@ -289,9 +279,9 @@
 			flex-direction: column;
 			align-items: stretch;
 			gap: 0;
-			padding: 5rem 2rem 2rem; /* top padding clears the close button */
+			padding: 5rem 2rem 2rem;
 			background: var(--color-bg);
-			border-left: 1px solid var(--color-empty); /* edge stays visible in dark mode */
+			border-left: 1px solid var(--color-empty);
 			box-shadow: -8px 0 24px rgb(0 0 0 / 0.15);
 			z-index: 2;
 			transform: translateX(100%);
@@ -309,7 +299,6 @@
 				visibility 0s;
 		}
 
-		/* Keep the button above the panel so it doubles as the close button. */
 		.menu-button {
 			position: relative;
 			z-index: 3;
@@ -324,7 +313,7 @@
 			display: block;
 			position: fixed;
 			inset: 0;
-			z-index: 1; /* above the social icons, below the menu panel */
+			z-index: 1;
 			padding: 0;
 			border: none;
 			background: rgb(0 0 0 / 0.2);

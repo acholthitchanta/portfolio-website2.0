@@ -74,7 +74,6 @@
 		min-width: 0;
 	}
 
-	/* The graph fills the rest of the row and stays in view while the projects scroll. */
 	.layout > :global(.graph) {
 		flex: 1 1 0;
 		min-width: 0;
@@ -113,7 +112,6 @@
 		gap: 2rem;
 		max-width: calc(40rem + 2.5rem);
 		min-height: 150px;
-		/* padding + matching negative margin keeps the text aligned with the heading */
 		padding: 1.25rem;
 		margin-inline: -1.25rem;
 		border-radius: 0.75rem;

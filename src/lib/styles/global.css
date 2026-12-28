@@ -17,16 +17,15 @@
 	--color-text: #111111;
 	--color-secondary: #2563eb;
 	--color-secondary-dark: color-mix(in srgb, var(--color-secondary) 70%, black);
-	--color-muted: #6b6b6b; /* secondary text */
-	--color-hover: #f2f2f2; /* card hover background */
-	--color-empty: #ebebeb; /* empty contribution squares */
+	--color-muted: #6b6b6b;
+	--color-hover: #f2f2f2;
+	--color-empty: #ebebeb;
 	color-scheme: light;
 	--font-sans: 'Poppins', system-ui, sans-serif;
 	--font-heading: 'Lato', system-ui, sans-serif;
 	--page-gutter: clamp(1.25rem, 8vw, 8rem);
 }
 
-/* Set by the theme toggle in the nav (and by the script in app.html before first paint). */
 :root[data-theme='dark'] {
 	--color-bg: #121212;
 	--color-text: #ededed;

@@ -1,0 +1,301 @@
+{
+  ".svelte-kit/generated/build/env/config.js": {
+    "file": "env.js",
+    "name": "env",
+    "src": ".svelte-kit/generated/build/env/config.js",
+    "isEntry": true
+  },
+  "_PosterImage.js": {
+    "file": "chunks/PosterImage.js",
+    "name": "PosterImage",
+    "imports": [
+      "_server.js"
+    ],
+    "css": [
+      "_app/immutable/assets/PosterImage.poQLa0B5.css"
+    ],
+    "assets": [
+      "_app/immutable/assets/Sade.IUYaWVDh.jpg",
+      "_app/immutable/assets/Tv girl.BqiXoWY-.jpg",
+      "_app/immutable/assets/adrianne lenker.CKY2Q0It.jpg",
+      "_app/immutable/assets/american football.xf64SQxT.jpg",
+      "_app/immutable/assets/anri timely.7V0jvAwS.jpg",
+      "_app/immutable/assets/ants from up there.DG0OQBC7.jpg",
+      "_app/immutable/assets/beserk.DAMtowi5.jpg",
+      "_app/immutable/assets/boris-feedbacker.B5rKYV_z.jpg",
+      "_app/immutable/assets/bowie.cYsoNELs.jpg",
+      "_app/immutable/assets/daftpunk.DpmKRDJM.jpg",
+      "_app/immutable/assets/edne.Cr_-czQ7.jpg",
+      "_app/immutable/assets/evangelion.Cyd8mh18.jpg",
+      "_app/immutable/assets/golden age of presidents.D4yTu3wn.jpg",
+      "_app/immutable/assets/igor.jHJ3imJ6.jpg",
+      "_app/immutable/assets/john coltrane.Ct-xNh4y.jpg",
+      "_app/immutable/assets/kendrick lamar.BiHBuNit.jpg",
+      "_app/immutable/assets/lemonandlimeflavors.CtXjg2yc.jpg",
+      "_app/immutable/assets/mfdoom.Dt-bS4tQ.jpg",
+      "_app/immutable/assets/microphones.BOIrhjwY.jpg",
+      "_app/immutable/assets/miles davis.Bd43gPQm.jpg",
+      "_app/immutable/assets/monogatari.CuhpEwVo.jpg",
+      "_app/immutable/assets/nujabes.Ch8PxpRG.jpg",
+      "_app/immutable/assets/psycho american.DB8odtjg.jpg",
+      "_app/immutable/assets/revenge of the sith.Do8DhXqM.jpg",
+      "_app/immutable/assets/the strokes.BwVIkx9s.jpg",
+      "_app/immutable/assets/vagabond.C5U31seW.jpg",
+      "_app/immutable/assets/velvetunderground.BMlFP2bu.jpg",
+      "_app/immutable/assets/wave to earth.C05SU66L.jpg"
+    ]
+  },
+  "_PosterImage.poQLa0B5.css": {
+    "file": "_app/immutable/assets/PosterImage.poQLa0B5.css",
+    "src": "_PosterImage.poQLa0B5.css"
+  },
+  "_index-server.js": {
+    "file": "chunks/index-server.js",
+    "name": "index-server",
+    "imports": [
+      "_server.js"
+    ]
+  },
+  "_internal.js": {
+    "file": "chunks/internal.js",
+    "name": "internal"
+  },
+  "_server.js": {
+    "file": "chunks/server.js",
+    "name": "server"
+  },
+  "_state.js": {
+    "file": "chunks/state.js",
+    "name": "state",
+    "imports": [
+      "_server.js",
+      "_index-server.js"
+    ]
+  },
+  "node_modules/@sveltejs/kit/src/runtime/app/server/remote/index.js": {
+    "file": "remote-entry.js",
+    "name": "remote-entry",
+    "src": "node_modules/@sveltejs/kit/src/runtime/app/server/remote/index.js",
+    "isEntry": true,
+    "imports": [
+      "_internal.js"
+    ]
+  },
+  "node_modules/@sveltejs/kit/src/runtime/components/error.svelte": {
+    "file": "entries/fallbacks/error.svelte.js",
+    "name": "entries/fallbacks/error.svelte",
+    "src": "node_modules/@sveltejs/kit/src/runtime/components/error.svelte",
+    "isEntry": true,
+    "imports": [
+      "_server.js",
+      "_state.js"
+    ]
+  },
+  "node_modules/@sveltejs/kit/src/runtime/server/index.js": {
+    "file": "index.js",
+    "name": "index",
+    "src": "node_modules/@sveltejs/kit/src/runtime/server/index.js",
+    "isEntry": true,
+    "imports": [
+      "_internal.js"
+    ],
+    "dynamicImports": [
+      "node_modules/@sveltejs/kit/src/runtime/server/instance.js"
+    ]
+  },
+  "node_modules/@sveltejs/kit/src/runtime/server/instance.js": {
+    "file": "chunks/instance.js",
+    "name": "instance",
+    "src": "node_modules/@sveltejs/kit/src/runtime/server/instance.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_internal.js",
+      ".svelte-kit/generated/build/env/config.js",
+      "_server.js"
+    ]
+  },
+  "src/lib/assets/instagram.svg": {
+    "file": "_app/immutable/assets/instagram.DwmZPwi9.svg",
+    "src": "src/lib/assets/instagram.svg"
+  },
+  "src/lib/assets/posters/Sade.jpg": {
+    "file": "_app/immutable/assets/Sade.IUYaWVDh.jpg",
+    "src": "src/lib/assets/posters/Sade.jpg"
+  },
+  "src/lib/assets/posters/Tv girl.jpg": {
+    "file": "_app/immutable/assets/Tv girl.BqiXoWY-.jpg",
+    "src": "src/lib/assets/posters/Tv girl.jpg"
+  },
+  "src/lib/assets/posters/adrianne lenker.jpg": {
+    "file": "_app/immutable/assets/adrianne lenker.CKY2Q0It.jpg",
+    "src": "src/lib/assets/posters/adrianne lenker.jpg"
+  },
+  "src/lib/assets/posters/american football.jpg": {
+    "file": "_app/immutable/assets/american football.xf64SQxT.jpg",
+    "src": "src/lib/assets/posters/american football.jpg"
+  },
+  "src/lib/assets/posters/anri timely.jpg": {
+    "file": "_app/immutable/assets/anri timely.7V0jvAwS.jpg",
+    "src": "src/lib/assets/posters/anri timely.jpg"
+  },
+  "src/lib/assets/posters/ants from up there.jpg": {
+    "file": "_app/immutable/assets/ants from up there.DG0OQBC7.jpg",
+    "src": "src/lib/assets/posters/ants from up there.jpg"
+  },
+  "src/lib/assets/posters/beserk.jpg": {
+    "file": "_app/immutable/assets/beserk.DAMtowi5.jpg",
+    "src": "src/lib/assets/posters/beserk.jpg"
+  },
+  "src/lib/assets/posters/boris-feedbacker.jpg": {
+    "file": "_app/immutable/assets/boris-feedbacker.B5rKYV_z.jpg",
+    "src": "src/lib/assets/posters/boris-feedbacker.jpg"
+  },
+  "src/lib/assets/posters/bowie.jpg": {
+    "file": "_app/immutable/assets/bowie.cYsoNELs.jpg",
+    "src": "src/lib/assets/posters/bowie.jpg"
+  },
+  "src/lib/assets/posters/daftpunk.jpg": {
+    "file": "_app/immutable/assets/daftpunk.DpmKRDJM.jpg",
+    "src": "src/lib/assets/posters/daftpunk.jpg"
+  },
+  "src/lib/assets/posters/edne.jpg": {
+    "file": "_app/immutable/assets/edne.Cr_-czQ7.jpg",
+    "src": "src/lib/assets/posters/edne.jpg"
+  },
+  "src/lib/assets/posters/evangelion.jpg": {
+    "file": "_app/immutable/assets/evangelion.Cyd8mh18.jpg",
+    "src": "src/lib/assets/posters/evangelion.jpg"
+  },
+  "src/lib/assets/posters/golden age of presidents.jpg": {
+    "file": "_app/immutable/assets/golden age of presidents.D4yTu3wn.jpg",
+    "src": "src/lib/assets/posters/golden age of presidents.jpg"
+  },
+  "src/lib/assets/posters/igor.jpg": {
+    "file": "_app/immutable/assets/igor.jHJ3imJ6.jpg",
+    "src": "src/lib/assets/posters/igor.jpg"
+  },
+  "src/lib/assets/posters/john coltrane.jpg": {
+    "file": "_app/immutable/assets/john coltrane.Ct-xNh4y.jpg",
+    "src": "src/lib/assets/posters/john coltrane.jpg"
+  },
+  "src/lib/assets/posters/kendrick lamar.jpg": {
+    "file": "_app/immutable/assets/kendrick lamar.BiHBuNit.jpg",
+    "src": "src/lib/assets/posters/kendrick lamar.jpg"
+  },
+  "src/lib/assets/posters/lemonandlimeflavors.jpg": {
+    "file": "_app/immutable/assets/lemonandlimeflavors.CtXjg2yc.jpg",
+    "src": "src/lib/assets/posters/lemonandlimeflavors.jpg"
+  },
+  "src/lib/assets/posters/mfdoom.jpg": {
+    "file": "_app/immutable/assets/mfdoom.Dt-bS4tQ.jpg",
+    "src": "src/lib/assets/posters/mfdoom.jpg"
+  },
+  "src/lib/assets/posters/microphones.jpg": {
+    "file": "_app/immutable/assets/microphones.BOIrhjwY.jpg",
+    "src": "src/lib/assets/posters/microphones.jpg"
+  },
+  "src/lib/assets/posters/miles davis.jpg": {
+    "file": "_app/immutable/assets/miles davis.Bd43gPQm.jpg",
+    "src": "src/lib/assets/posters/miles davis.jpg"
+  },
+  "src/lib/assets/posters/monogatari.jpg": {
+    "file": "_app/immutable/assets/monogatari.CuhpEwVo.jpg",
+    "src": "src/lib/assets/posters/monogatari.jpg"
+  },
+  "src/lib/assets/posters/nujabes.jpg": {
+    "file": "_app/immutable/assets/nujabes.Ch8PxpRG.jpg",
+    "src": "src/lib/assets/posters/nujabes.jpg"
+  },
+  "src/lib/assets/posters/psycho american.jpg": {
+    "file": "_app/immutable/assets/psycho american.DB8odtjg.jpg",
+    "src": "src/lib/assets/posters/psycho american.jpg"
+  },
+  "src/lib/assets/posters/revenge of the sith.jpg": {
+    "file": "_app/immutable/assets/revenge of the sith.Do8DhXqM.jpg",
+    "src": "src/lib/assets/posters/revenge of the sith.jpg"
+  },
+  "src/lib/assets/posters/the strokes.jpg": {
+    "file": "_app/immutable/assets/the strokes.BwVIkx9s.jpg",
+    "src": "src/lib/assets/posters/the strokes.jpg"
+  },
+  "src/lib/assets/posters/vagabond.jpg": {
+    "file": "_app/immutable/assets/vagabond.C5U31seW.jpg",
+    "src": "src/lib/assets/posters/vagabond.jpg"
+  },
+  "src/lib/assets/posters/velvetunderground.jpg": {
+    "file": "_app/immutable/assets/velvetunderground.BMlFP2bu.jpg",
+    "src": "src/lib/assets/posters/velvetunderground.jpg"
+  },
+  "src/lib/assets/posters/wave to earth.jpg": {
+    "file": "_app/immutable/assets/wave to earth.C05SU66L.jpg",
+    "src": "src/lib/assets/posters/wave to earth.jpg"
+  },
+  "src/routes/+layout.svelte": {
+    "file": "entries/pages/_layout.svelte.js",
+    "name": "entries/pages/_layout.svelte",
+    "src": "src/routes/+layout.svelte",
+    "isEntry": true,
+    "imports": [
+      "_server.js",
+      "_state.js",
+      "_index-server.js"
+    ],
+    "css": [
+      "_app/immutable/assets/_layout.CtVx_3tC.css"
+    ],
+    "assets": [
+      "_app/immutable/assets/instagram.DwmZPwi9.svg"
+    ]
+  },
+  "src/routes/+page.svelte": {
+    "file": "entries/pages/_page.svelte.js",
+    "name": "entries/pages/_page.svelte",
+    "src": "src/routes/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_server.js",
+      "_PosterImage.js"
+    ],
+    "css": [
+      "_app/immutable/assets/_page.DkFRJ2W4.css"
+    ]
+  },
+  "src/routes/experience/+page.svelte": {
+    "file": "entries/pages/experience/_page.svelte.js",
+    "name": "entries/pages/experience/_page.svelte",
+    "src": "src/routes/experience/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_server.js"
+    ],
+    "css": [
+      "_app/immutable/assets/_page.F0kYwpAU.css"
+    ]
+  },
+  "src/routes/gallery/+page.svelte": {
+    "file": "entries/pages/gallery/_page.svelte.js",
+    "name": "entries/pages/gallery/_page.svelte",
+    "src": "src/routes/gallery/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_server.js",
+      "_PosterImage.js"
+    ],
+    "css": [
+      "_app/immutable/assets/_page.CsghM4Ka.css"
+    ]
+  },
+  "src/routes/projects/+page.svelte": {
+    "file": "entries/pages/projects/_page.svelte.js",
+    "name": "entries/pages/projects/_page.svelte",
+    "src": "src/routes/projects/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_server.js",
+      "_index-server.js"
+    ],
+    "css": [
+      "_app/immutable/assets/_page.CTVFEuN4.css"
+    ]
+  }
+}

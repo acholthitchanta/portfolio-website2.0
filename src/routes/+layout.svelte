@@ -23,7 +23,6 @@
 </div>
 
 <style>
-	/* Keeps the footer at the bottom of the window on short pages. */
 	.shell {
 		min-height: 100vh;
 		display: flex;

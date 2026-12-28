@@ -28,10 +28,9 @@
 	.item:hover {
 		transform: scale(1.05);
 		position: relative;
-		z-index: 1; /* sit above neighbors while enlarged */
+		z-index: 1;
 	}
 
-	/* On phones, two posters per row. */
 	@media (max-width: 700px) {
 		.grid {
 			grid-template-columns: repeat(2, 1fr);

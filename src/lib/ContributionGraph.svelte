@@ -8,10 +8,8 @@
 
 	let { user }: { user: string } = $props();
 
-	// 'loading' shows the placeholder grid; null means the service failed, so the graph is hidden.
 	let data = $state<ContributionData | null | 'loading'>('loading');
 
-	// Fetch in the browser after the page has shown, so the projects never wait on GitHub.
 	onMount(() => {
 		let cancelled = false;
 		getContributions(user).then((result) => {
@@ -27,7 +25,6 @@
 	const fmt = (date: string, opts: Intl.DateTimeFormatOptions) =>
 		parse(date).toLocaleDateString('en-US', { timeZone: 'UTC', ...opts });
 
-	// Group days into Sunday-first weeks, padding the first week so days line up.
 	const weeks = $derived.by(() => {
 		const result: (Contribution | null)[][] = [];
 		if (!contributions.length) return result;
@@ -43,16 +40,14 @@
 		return result;
 	});
 
-	// Label a week with its month when the 1st of that month falls in it.
 	const monthLabel = (week: (Contribution | null)[]) => {
 		const first = week.find((d) => d && d.date.endsWith('-01'));
 		return first ? fmt(first.date, { month: 'short' }) : '';
 	};
 
-	// If the graph is too wide to fit it scrolls sideways; start at the most recent weeks.
 	let weeksEl = $state<HTMLDivElement>();
 	$effect(() => {
-		weeks; // re-run once the real squares render
+		weeks;
 		if (weeksEl) weeksEl.scrollLeft = weeksEl.scrollWidth;
 	});
 
@@ -70,7 +65,6 @@
 </script>
 
 {#if data === 'loading'}
-	<!-- placeholder the same size as the real graph, so nothing jumps when it loads -->
 	<aside class="graph skeleton" aria-busy="true" aria-label="Loading GitHub contributions">
 		<span class="summary placeholder-text"></span>
 		<div class="weeks" bind:this={weeksEl}>
@@ -101,7 +95,6 @@
 					<span class="month">{monthLabel(week)}</span>
 					{#each week as day, j (j)}
 						{#if day}
-							<!-- tooltip is visual only; the graph's aria-label covers screen readers -->
 							<!-- svelte-ignore a11y_no_static_element_interactions -->
 							<span
 								class="day"
@@ -152,11 +145,10 @@
 		color: var(--color-secondary-dark);
 	}
 
-	/* One column per week, oldest on the left, like GitHub. Scrolls sideways if it doesn't fit. */
 	.weeks {
 		display: flex;
 		gap: var(--cell-gap);
-		padding-top: 1.25rem; /* room for month labels */
+		padding-top: 1.25rem;
 		overflow-x: auto;
 		scrollbar-width: thin;
 	}
@@ -225,7 +217,6 @@
 		z-index: 10;
 	}
 
-	/* Loading placeholder: gray squares and bars that gently pulse. */
 	.skeleton .day,
 	.placeholder-text {
 		background: var(--color-empty);

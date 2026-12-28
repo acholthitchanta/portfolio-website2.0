@@ -81,7 +81,6 @@
 		color: var(--color-muted);
 	}
 
-	/* A thin line (same as the footer's) separates Education from Work. */
 	section + section {
 		max-width: 50rem;
 		padding-top: 2rem;
@@ -102,7 +101,6 @@
 		flex-direction: column;
 		justify-content: center;
 		max-width: calc(50rem + 2.5rem);
-		/* padding + matching negative margin keeps the text aligned with the heading */
 		padding: 1.25rem;
 		margin-inline: -1.25rem;
 		border-radius: 0.75rem;
