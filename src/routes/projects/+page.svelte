@@ -37,6 +37,14 @@
 				'A platform for discovering and supporting local businesses through listings, reviews, and coupons, with authentication and search and filtering. React + Firebase stack. 3rd place at FBLA State Coding & Programming.',
 			meta: 'March 2026'
 		}
+
+			{
+			title: 'Portfolio Website',
+			href: 'https://acholthitchanta.github.io',
+			description:
+				'My first website (and my first real coding project). Built with just vanilla HTML/CSS/JS.',
+			meta: 'June 2025'
+		}
 		
 	];
 </script>
