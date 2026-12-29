@@ -38,7 +38,15 @@
 			meta: 'March 2026'
 		}
 
-			{
+		{
+			title: 'Numsify',
+			href: 'https://github.com/acholthitchanta/numsify',
+			description:
+				'Music service for querying detailed stats about artists, albums, and tracks. Users can search for artists and their releases and see detailed stats for each page (genres, recommendations, popular tracks, etc). Frontend built with React. Uses SpotifyAPI and Last.fm's database for its catalogue.',
+			meta: 'July 2025'
+		}
+
+		{
 			title: 'Portfolio Website',
 			href: 'https://acholthitchanta.github.io',
 			description:
