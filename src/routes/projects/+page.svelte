@@ -3,10 +3,10 @@
 
 	const projects = [
 		{
-			title: 'Goalkeeper',
+			title: 'GoalKeeper',
 			href: 'https://github.com/acholthitchanta/goalkeeper',
 			description:
-				'A productivity tracker & goal planner. Breaks down big goals into monthly milestones, weekly goals, and daily tasks with optional AI-generated plans and tracks progress over time. Built with Next.js, TypeScript, Supabase, and OpenAI API.',
+				'A productivity tracker & goal planner. Breaks down big goals into monthly milestones, weekly goals, and daily tasks with optional AI-generated plans. Built with Next.js, TypeScript, Supabase, and OpenAI API.',
 			meta: 'December 2026'
 		},
 		{
